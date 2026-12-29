@@ -115,3 +115,9 @@ Archive in Xcode (`Product → Archive`), upload to App Store Connect, then subm
 Fonts: Newsreader, Inter, and Playfair Display are bundled under the SIL Open Font License. License files are in `Sovereign/Resources/Fonts/`.
 
 Brand: coin and wordmark downloaded from [sovereignpoints.com](https://sovereignpoints.com).
+
+## Rights
+
+All rights reserved, SOVEREIGN.
+
+This repository is the source for the SOVEREIGN iPhone app. It is a brand product and is not released under an open-source license. The bundled Newsreader, Inter, and Playfair Display fonts remain under the SIL Open Font License; those license files are in `Sovereign/Resources/Fonts/`.
