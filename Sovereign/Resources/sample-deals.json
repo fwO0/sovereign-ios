@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "feedVersion": "sample-2026.12.29",
+  "isSample": true,
+  "updatedAt": "2026-12-29",
+  "deals": [
+    {
+      "id": "sample-csp-75k",
+      "title": "Chase Sapphire Preferred 75,000 points",
+      "kind": "card",
+      "summary": "Sample entry modeled on the public 75,000-point offer after $5,000 spend in 3 months. Confirm the live offer on Chase before applying.",
+      "valueLabel": "75,000 points",
+      "expires": "Sample — not a live offer",
+      "isSample": true,
+      "sourceURL": "https://sovereignpoints.com"
+    },
+    {
+      "id": "sample-amex-gold",
+      "title": "Amex Gold welcome offer",
+      "kind": "card",
+      "summary": "Sample entry. Amex welcome offers vary by applicant and channel. Confirm the offer you are shown before applying.",
+      "valueLabel": "See current offer",
+      "expires": "Sample — not a live offer",
+      "isSample": true,
+      "sourceURL": "https://sovereignpoints.com"
+    },
+    {
+      "id": "sample-chase-virgin-bonus",
+      "title": "Chase to Virgin Atlantic 40% transfer bonus",
+      "kind": "transfer",
+      "summary": "Sample feed item for the December 2026 Chase to Virgin Atlantic bonus ending December 30, 2026. The Transfer guide hides bonuses after their end date.",
+      "valueLabel": "40% bonus",
+      "expires": "2026-12-30",
+      "isSample": true,
+      "sourceURL": "https://frequentmiler.com/current-point-transfer-bonuses/"
+    },
+    {
+      "id": "sample-hyatt-chart",
+      "title": "Hyatt award nights from 3,000 points",
+      "kind": "hotel",
+      "summary": "Sample reminder that World of Hyatt still publishes a category chart. The live price depends on the hotel and the night's price level.",
+      "valueLabel": "From 3,000 points",
+      "expires": "Sample — not a live offer",
+      "isSample": true,
+      "sourceURL": "https://thepointsguy.com/loyalty-programs/hyatt-award-chart"
+    },
+    {
+      "id": "sample-flyingblue-promo",
+      "title": "Flying Blue Promo Rewards",
+      "kind": "flight",
+      "summary": "Sample placeholder for a monthly Flying Blue Promo Rewards note. SOVEREIGN can publish live deal JSON later without an app update.",
+      "valueLabel": "Check current month",
+      "expires": "Sample — not a live offer",
+      "isSample": true,
+      "sourceURL": "https://www.flyingblue.com"
+    }
+  ]
+}

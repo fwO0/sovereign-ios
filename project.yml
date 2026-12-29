@@ -1,0 +1,64 @@
+name: Sovereign
+options:
+  bundleIdPrefix: com.sovereignpoints
+  deploymentTarget:
+    iOS: "17.0"
+  createIntermediateGroups: true
+  developmentLanguage: en
+settings:
+  base:
+    SWIFT_VERSION: "5.0"
+    TARGETED_DEVICE_FAMILY: "1"
+    IPHONEOS_DEPLOYMENT_TARGET: "17.0"
+    SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD: false
+    SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD: false
+targets:
+  Sovereign:
+    type: application
+    platform: iOS
+    sources:
+      - path: Sovereign
+        excludes:
+          - Resources/Fonts/OFL-*.txt
+    resources:
+      - path: Sovereign/Resources/Assets.xcassets
+      - path: Sovereign/Resources/sovereign-catalog.json
+      - path: Sovereign/Resources/sample-deals.json
+      - path: Sovereign/Resources/Fonts/Newsreader.ttf
+      - path: Sovereign/Resources/Fonts/Newsreader-Italic.ttf
+      - path: Sovereign/Resources/Fonts/Inter.ttf
+      - path: Sovereign/Resources/Fonts/PlayfairDisplay.ttf
+      - path: Sovereign/Resources/Fonts/OFL-Newsreader.txt
+      - path: Sovereign/Resources/Fonts/OFL-Inter.txt
+      - path: Sovereign/Resources/Fonts/OFL-PlayfairDisplay.txt
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.sovereignpoints.app
+        PRODUCT_NAME: Sovereign
+        MARKETING_VERSION: "1.0.0"
+        CURRENT_PROJECT_VERSION: "1"
+        INFOPLIST_FILE: Sovereign/Info.plist
+        GENERATE_INFOPLIST_FILE: false
+        ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
+        ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME: AccentColor
+        TARGETED_DEVICE_FAMILY: "1"
+        SUPPORTS_MACCATALYST: false
+        CODE_SIGN_STYLE: Automatic
+        DEVELOPMENT_TEAM: ""
+    scheme:
+      testTargets:
+        - SovereignTests
+  SovereignTests:
+    type: bundle.unit-test
+    platform: iOS
+    sources:
+      - SovereignTests
+      - path: Sovereign/Resources/sovereign-catalog.json
+    dependencies:
+      - target: Sovereign
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.sovereignpoints.app.tests
+        GENERATE_INFOPLIST_FILE: true
+        TEST_HOST: "$(BUILT_PRODUCTS_DIR)/Sovereign.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/Sovereign"
+        BUNDLE_LOADER: "$(TEST_HOST)"
